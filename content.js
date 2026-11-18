@@ -1,7 +1,7 @@
 /*
   MVG Math Website: all content lives in this file.
 
-  Links: a path like "MVG Y9 Math 26.27/..." points to a file on the Desktop
+  Links: a path like "CCS Extra/MVG Y9 Math 26.27/..." points to a file on the Desktop
   (filesBase is prepended). A full https:// link (e.g. Google Drive) is used as is.
   Leave a link as "" to show it as "Coming soon".
 
@@ -16,7 +16,7 @@
 */
 
 const SITE = {
-  updated: "12 Nov 2026",
+  updated: "18 Nov 2026",
   draft: false,
   filesBase: "../",
 
@@ -45,7 +45,8 @@ const SITE = {
       name: "Year 9 Math",
       course: "Pre-IB Year 3",
       upcoming: [
-        { week: "2026-11-23", what: "Unit 2 review, then Unit 2 test (Friday 27 Nov)" },
+        { week: "2026-11-23", what: "Unit 2 review (Thursday and Friday)" },
+        { week: "2026-11-30", what: "Unit 2 test (Monday 30 Nov)" },
         { week: "2026-11-30", what: "Unit 3 begins" },
         { week: "2026-12-14", what: "Unit 3 mid-unit quiz (3.1–3.4)" }
       ],
@@ -54,17 +55,17 @@ const SITE = {
           id: "unit-1", code: "Unit 1", title: "Real Numbers, Powers and Roots", status: "done", dates: "Term 1",
           materials: [
             { title: "Notes and assignments (1.1–1.6)",
-              notes: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Notes/Y9 Unit 1 Notes (all).pdf",
-              solutions: "MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Notes - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assignments/Y9 Unit 1 Assignments (all).pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Assignments - Answer key.pdf" },
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Notes/Y9 Unit 1 Notes (all).pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Notes - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assignments/Y9 Unit 1 Assignments (all).pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Assignments - Answer key.pdf" },
             { title: "Quiz review (1.1–1.4)",
-              review: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assessments/Y9 Unit 1 Quiz Review.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Quiz Review - Answer key.pdf" },
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assessments/Y9 Unit 1 Quiz Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Quiz Review - Answer key.pdf" },
             { title: "Unit review",
-              review: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assessments/Y9 Unit 1 Unit Review.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Unit Review - Answer key.pdf" },
-            { title: "Slides: whole unit", slides: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Slides/Y9 Unit 1 Slides.pdf" }
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Assessments/Y9 Unit 1 Unit Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/Unit 1 Unit Review - Answer key.pdf" },
+            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 Slides/Y9 Unit 1 Slides.pdf" }
           ],
           lessons: [
             { code: "1.1", title: "Index Notation and Laws of Indices", ican: [
@@ -92,7 +93,7 @@ const SITE = {
               "model repeated doubling or halving with powers, such as 50 × 2ⁿ",
               "explain what the exponent means in context, such as the number of years or halvings"] }
           ].map(l => {
-            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 ", s = "MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/";
+            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 1 - Real Numbers, Powers and Roots/Y9 Unit 1 ", s = "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 1 Real Numbers, Powers and Roots/";
             return { ...l,
               notes: `${d}Notes/Y9 ${n} Notes.pdf`,
               solutions: `${s}${n} Notes - Worked solutions.pdf`,
@@ -101,25 +102,25 @@ const SITE = {
           })
         },
         {
-          id: "unit-2", code: "Unit 2", title: "Equations, Systems and Sequences", status: "now", dates: "19 Oct – 27 Nov",
+          id: "unit-2", code: "Unit 2", title: "Equations, Systems and Sequences", status: "now", dates: "19 Oct – 30 Nov",
           materials: [
             { title: "Part 1 packet (2.1–2.4)",
-              notes: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Notes/Y9 Unit 2 Notes Part 1.pdf",
-              solutions: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Notes Part 1 - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assignments/Y9 Unit 2 Assignments Part 1.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Assignments Part 1 - Answer key.pdf" },
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Notes/Y9 Unit 2 Notes Part 1.pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Notes Part 1 - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assignments/Y9 Unit 2 Assignments Part 1.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Assignments Part 1 - Answer key.pdf" },
             { title: "Part 2 packet (2.5–2.8)",
-              notes: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Notes/Y9 Unit 2 Notes Part 2.pdf",
-              solutions: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Notes Part 2 - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assignments/Y9 Unit 2 Assignments Part 2.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Assignments Part 2 - Answer key.pdf" },
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Notes/Y9 Unit 2 Notes Part 2.pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Notes Part 2 - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assignments/Y9 Unit 2 Assignments Part 2.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Assignments Part 2 - Answer key.pdf" },
             { title: "Quiz review (2.1–2.4)",
-              review: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Quiz Review.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Quiz Review - Answer key.pdf" },
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Quiz Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Quiz Review - Answer key.pdf" },
             { title: "Unit review",
-              review: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Unit Review.pdf",
-              answers: "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Unit Review - Answer key.pdf" },
-            { title: "Slides: whole unit", slides: "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Slides/Y9 Unit 2 Slides.pdf" }
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Unit Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Unit Review - Answer key.pdf" },
+            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Slides/Y9 Unit 2 Slides.pdf" }
           ],
           lessons: [
             { code: "2.1", title: "Equations with Variables on Both Sides", ican: [
@@ -157,7 +158,7 @@ const SITE = {
               "plot the terms as points (n, uₙ) and explain why they lie on a straight line",
               "switch between the term-to-term rule and the position-to-term rule"] }
           ].map(l => {
-            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Drafts/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 ", s = "MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/";
+            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 ", s = "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/";
             return { ...l,
               notes: `${d}Notes/Y9 ${n} Notes.pdf`,
               solutions: `${s}${n} Notes - Worked solutions.pdf`,
@@ -220,13 +221,11 @@ const SITE = {
       name: "Year 10 Standard",
       course: "Pre-IB Year 4",
       upcoming: [
-        { week: "2026-11-09", what: "Unit 2 review" },
         { week: "2026-11-16", what: "Unit 2 test (Monday), then Unit 3 Function Families and Models begins" },
-        { week: "2026-11-30", what: "Unit 3 mid-unit quiz (3.1–3.4)" },
-        { week: "2026-12-14", what: "Unit 3 test" }
+        { week: "2027-02-01", what: "Unit 3 test (Monday 1 Feb)" }
       ],
       tools: [
-        { label: "Formula booklet", link: "MVG Pre-IB Drafts/Y10 Math/Formula Booklet/Y10 Formula Booklet.pdf" },
+        { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y10 Math/Formula Booklet/Y10 Formula Booklet.pdf" },
         { label: "Getting to know your TI-Nspire", link: "" }
       ],
       units: [
@@ -234,15 +233,15 @@ const SITE = {
           id: "unit-1", code: "Unit 1", title: "Real Numbers, Indices and Accuracy", status: "done", dates: "Term 1",
           materials: [
             { title: "Unit packet",
-              notes: "MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Notes.pdf",
-              solutions: "MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Notes - Worked solutions.pdf",
-              assignment: "MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Assignments.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Assignments - Answer key.pdf",
-              slides: "MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Y10 Standard 1.Presentation.pdf" },
+              notes: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Notes.pdf",
+              solutions: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Notes - Worked solutions.pdf",
+              assignment: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Assignments.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 1 Real Numbers, Indices and Accuracy/Unit 1 Assignments - Answer key.pdf",
+              slides: "CCS Extra/MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Y10 Standard 1.Presentation.pdf" },
             { title: "Quiz review (1.1–1.3)",
-              review: "MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 1.123 Review.pdf",
-              answers: "MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 1.123 Review KEY.pdf" },
-            { title: "Unit review", review: "MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 Unit 1 Review.pdf" }
+              review: "CCS Extra/MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 1.123 Review.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 1.123 Review KEY.pdf" },
+            { title: "Unit review", review: "CCS Extra/MVG Y10 Standard 26.27/Unit 1 Real Numbers, Indices and Accuracy/Assessments/MVG Y10 Unit 1 Review.pdf" }
           ],
           lessons: []
         },
@@ -250,17 +249,17 @@ const SITE = {
           id: "unit-2", code: "Unit 2", title: "Algebra", status: "done", dates: "Term 1 – 16 Nov",
           materials: [
             { title: "Unit packet",
-              notes: "MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Notes/Student Versions/Unit 2 Algebra - Notes Student.pdf",
-              solutions: "MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Notes - Worked solutions.pdf",
-              assignment: "MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Assignments/Student Versions/Unit 2 Algebra - Assignments Student.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Assignments - Answer key.pdf",
-              slides: "MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Slides/Y10 Unit 2 Algebra SLIDES.pdf" },
+              notes: "CCS Extra/MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Notes/Student Versions/Unit 2 Algebra - Notes Student.pdf",
+              solutions: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Notes - Worked solutions.pdf",
+              assignment: "CCS Extra/MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Assignments/Student Versions/Unit 2 Algebra - Assignments Student.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Assignments - Answer key.pdf",
+              slides: "CCS Extra/MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Slides/Y10 Unit 2 Algebra SLIDES.pdf" },
             { title: "Quiz review (2.1–2.4)",
-              review: "MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Reviews/Student Versions/Unit 2 Algebra - Quiz Review Student.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Quiz Review - Answer key.pdf" },
+              review: "CCS Extra/MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Reviews/Student Versions/Unit 2 Algebra - Quiz Review Student.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Quiz Review - Answer key.pdf" },
             { title: "Unit review",
-              review: "MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Reviews/Student Versions/Unit 2 Algebra - Unit Review Student.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Unit Review - Answer key.pdf" }
+              review: "CCS Extra/MVG Y10 Standard 26.27/Y10 Standard Unit 2 Algebra (2026-27 version)/Reviews/Student Versions/Unit 2 Algebra - Unit Review Student.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 2 Algebra/Unit 2 Unit Review - Answer key.pdf" }
           ],
           lessons: [
             { code: "2.1", title: "Algebraic Manipulation", ican: ["simplify expressions, expand a single bracket and factorise"] },
@@ -275,20 +274,20 @@ const SITE = {
           ]
         },
         {
-          id: "unit-3", code: "Unit 3", title: "Function Families and Models", status: "now", dates: "16 Nov – 14 Dec",
+          id: "unit-3", code: "Unit 3", title: "Function Families and Models", status: "now", dates: "18 Nov – 1 Feb",
           materials: [
             { title: "Notes and assignments (3.1–3.7)",
-              notes: "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Notes/Y10 Std Unit 3 Notes (all).pdf",
-              solutions: "MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Notes - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assignments/Y10 Std Unit 3 Assignments (all).pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Assignments - Answer key.pdf" },
+              notes: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Notes/Y10 Std Unit 3 Notes (all).pdf",
+              solutions: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Notes - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assignments/Y10 Std Unit 3 Assignments (all).pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Assignments - Answer key.pdf" },
             { title: "Quiz review (3.1–3.4)",
-              review: "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assessments/Y10 Std Unit 3 Quiz Review.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Quiz Review - Answer key.pdf" },
+              review: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assessments/Y10 Std Unit 3 Quiz Review.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Quiz Review - Answer key.pdf" },
             { title: "Unit review",
-              review: "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assessments/Y10 Std Unit 3 Unit Review.pdf",
-              answers: "MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Unit Review - Answer key.pdf" },
-            { title: "Slides: whole unit", slides: "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Slides/Y10 Std Unit 3 Slides.pdf" }
+              review: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assessments/Y10 Std Unit 3 Unit Review.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Unit Review - Answer key.pdf" },
+            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Slides/Y10 Std Unit 3 Slides.pdf" }
           ],
           lessons: [
             { code: "3.1", title: "Reading Key Features of Functions", ican: [
@@ -324,7 +323,7 @@ const SITE = {
               "graph y = |x − 3| and explain it as the distance from 3",
               "solve |x − a| = d using distance, such as |x − 3| = 5"] }
           ].map(l => {
-            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Drafts/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 ", s = "MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/";
+            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 ", s = "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/";
             return { ...l,
               notes: `${d}Notes/Y10 Std ${n} Notes.pdf`,
               solutions: `${s}${n} Notes - Worked solutions.pdf`,
@@ -377,7 +376,7 @@ const SITE = {
         { week: "2026-12-14", what: "Term 2 review, then Term 2 test (Units 1–2)" }
       ],
       tools: [
-        { label: "Formula booklet", link: "MVG Pre-IB Drafts/Y11 Math/Formula Booklet/Y11 Formula Booklet.pdf" },
+        { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y11 Math/Formula Booklet/Y11 Formula Booklet.pdf" },
         { label: "TI-Nspire scavenger hunt", link: "MVG Y11 Extended 26.27/Resources/MVG TI NSpire Scavenger Hunt.pdf" },
         { label: "Getting to know your TI-Nspire", link: "" }
       ],
