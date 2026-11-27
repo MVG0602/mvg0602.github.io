@@ -6,9 +6,10 @@
     ["assignment", "Assignment"],
     ["review", "Review"],
     ["practice", "Practice quiz"],
+    ["paper", "Practice paper"],
+    ["investigation", "Investigation"],
     ["answers", "Answers"],
     ["extension", "Extension"],
-    ["investigation", "Investigation"],
     ["markscheme", "Markscheme"],
     ["slides", "Slides"]
   ];

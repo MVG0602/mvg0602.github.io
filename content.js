@@ -16,7 +16,7 @@
 */
 
 const SITE = {
-  updated: "18 Nov 2026",
+  updated: "27 Nov 2026",
   draft: false,
   filesBase: "../",
 
@@ -102,7 +102,7 @@ const SITE = {
           })
         },
         {
-          id: "unit-2", code: "Unit 2", title: "Equations, Systems and Sequences", status: "now", dates: "19 Oct – 30 Nov",
+          id: "unit-2", code: "Unit 2", title: "Equations, Systems and Sequences", status: "done", dates: "19 Oct – 30 Nov",
           materials: [
             { title: "Part 1 packet (2.1–2.4)",
               notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Notes/Y9 Unit 2 Notes Part 1.pdf",
@@ -119,8 +119,9 @@ const SITE = {
               answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Quiz Review - Answer key.pdf" },
             { title: "Unit review",
               review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Unit Review.pdf",
-              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Unit Review - Answer key.pdf" },
-            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Slides/Y9 Unit 2 Slides.pdf" }
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Unit Review - Answer key.pdf",
+              slides: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 2 - Equations, Systems and Sequences/Y9 Unit 2 Assessments/Y9 Unit 2 Unit Review - Slides.pdf" },
+            { title: "Slides: whole unit", slides: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 2 Equations, Systems and Sequences/Unit 2 Slides.pdf" }
           ],
           lessons: [
             { code: "2.1", title: "Equations with Variables on Both Sides", ican: [
@@ -168,17 +169,70 @@ const SITE = {
           })
         },
         {
-          id: "unit-3", code: "Unit 3", title: "Linear Functions and Models", status: "next", dates: "30 Nov – 1 Feb",
+          id: "unit-3", code: "Unit 3", title: "Linear Functions and Models", status: "now", dates: "30 Nov – 1 Feb",
+          materials: [
+            { title: "Part 1 packet (3.1–3.4)",
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes Part 1.pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Notes Part 1 - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assignments/Y9 Unit 3 Assignments Part 1.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Assignments Part 1 - Answer key.pdf" },
+            { title: "Part 2 packet (3.5–3.8)",
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes Part 2.pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Notes Part 2 - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assignments/Y9 Unit 3 Assignments Part 2.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Assignments Part 2 - Answer key.pdf" },
+            { title: "Quiz review (3.1–3.4)",
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assessments/Y9 Unit 3 Quiz Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Quiz Review - Answer key.pdf" },
+            { title: "Unit review",
+              review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assessments/Y9 Unit 3 Unit Review.pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Unit Review - Answer key.pdf" },
+            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Slides/Y9 Unit 3 Slides.pdf" }
+          ],
           lessons: [
-            { code: "3.1", title: "What Is a Function? Function Notation" },
-            { code: "3.2", title: "Domain and Range" },
-            { code: "3.3", title: "Describing and Sketching Graphs" },
-            { code: "3.4", title: "Gradient and Intercept as Rate and Initial Value" },
-            { code: "3.5", title: "The Equation y = mx + c" },
-            { code: "3.6", title: "Linear Models from Tables and Points" },
-            { code: "3.7", title: "Equations of Lines and Parallel Lines" },
-            { code: "3.8", title: "Additive and Multiplicative Change" }
-          ]
+            { code: "3.1", title: "What Is a Function? Function Notation", ican: [
+              "decide whether a mapping, table or graph is a function: exactly one output for each input",
+              "use the vertical line test to decide whether a graph shows a function",
+              "evaluate a function such as f(x) = 3x − 5, and solve f(x) = 10",
+              "explain what a statement such as f(3) = 7 means in context"] },
+            { code: "3.2", title: "Domain and Range", ican: [
+              "state the domain and range of a function from its graph",
+              "choose a sensible domain and range for a context, such as whole numbers of tickets",
+              "write a domain or range in set notation or interval notation"] },
+            { code: "3.3", title: "Describing and Sketching Graphs", ican: [
+              "describe where a graph is increasing, decreasing or constant",
+              "find the intercepts of a graph and explain what they mean in context",
+              "sketch a graph from a story, such as a journey or a bath filling and emptying",
+              "compare two functions shown in different forms, such as a table and an equation"] },
+            { code: "3.4", title: "Gradient and Intercept as Rate and Initial Value", ican: [
+              "find the gradient of a line from two points using rise over run",
+              "explain the gradient as a rate of change, with units such as km per hour",
+              "explain the y-intercept as the starting value in a context"] },
+            { code: "3.5", title: "The Equation y = mx + c", ican: [
+              "explain why a line has the same rise over run between any two of its points",
+              "explain why y = mx passes through the origin and y = mx + c is shifted up by c",
+              "graph a line from its equation, a table or its gradient and intercept"] },
+            { code: "3.6", title: "Linear Models from Tables and Points", ican: [
+              "write the equation of a line from a table, a graph or two points",
+              "explain what the gradient and intercept of a linear model mean in context",
+              "plot a function with graphing technology and read intercepts and intersections"] },
+            { code: "3.7", title: "Equations of Lines and Parallel Lines", ican: [
+              "write the equation of a line in the form y = mx + c",
+              "convert between y = mx + c and the general form ax + by + d = 0",
+              "recognise parallel lines from equal gradients and find a parallel line through a point"] },
+            { code: "3.8", title: "Additive and Multiplicative Change", ican: [
+              "tell linear from nonlinear functions using differences, a graph or an equation",
+              "explain why a function such as y = x² is not linear",
+              "spot additive change (same difference) and multiplicative change (same ratio) in a table",
+              "sketch graphs of additive and multiplicative change and compare their shapes"] }
+          ].map(l => {
+            const n = l.code.replace(".", ".0"), d = "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 ", s = "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/";
+            return { ...l,
+              notes: `${d}Notes/Y9 ${n} Notes.pdf`,
+              solutions: `${s}${n} Notes - Worked solutions.pdf`,
+              assignment: `${d}Assignments/Y9 ${n} Assignment.pdf`,
+              answers: `${s}${n} Assignment - Answer key.pdf` };
+          })
         },
         {
           id: "unit-4", code: "Unit 4", title: "Similarity, Pythagoras and Transformations", status: "next", dates: "Feb – Mar",
@@ -221,7 +275,6 @@ const SITE = {
       name: "Year 10 Standard",
       course: "Pre-IB Year 4",
       upcoming: [
-        { week: "2026-11-16", what: "Unit 2 test (Monday), then Unit 3 Function Families and Models begins" },
         { week: "2027-02-01", what: "Unit 3 test (Monday 1 Feb)" }
       ],
       tools: [
@@ -287,7 +340,11 @@ const SITE = {
             { title: "Unit review",
               review: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Assessments/Y10 Std Unit 3 Unit Review.pdf",
               answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Unit 3 Function Families and Models/Unit 3 Unit Review - Answer key.pdf" },
-            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Slides/Y10 Std Unit 3 Slides.pdf" }
+            { title: "Slides: whole unit", slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Unit 3 - Function Families and Models/Y10 Std Unit 3 Slides/Y10 Std Unit 3 Slides.pdf" },
+            { title: "Semester 1 Review",
+              review: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Semester 1 Review/Y10 Std Semester 1 Review.pdf",
+              answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Semester 1 Review/Semester 1 Review - Answer key.pdf",
+              slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Semester 1 Review/Y10 Std Semester 1 Review - Slides.pdf" }
           ],
           lessons: [
             { code: "3.1", title: "Reading Key Features of Functions", ican: [
@@ -377,6 +434,7 @@ const SITE = {
       ],
       tools: [
         { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y11 Math/Formula Booklet/Y11 Formula Booklet.pdf" },
+        { label: "Semester 1 exam formula sheet", link: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Formula Sheet.pdf" },
         { label: "TI-Nspire scavenger hunt", link: "MVG Y11 Extended 26.27/Resources/MVG TI NSpire Scavenger Hunt.pdf" },
         { label: "Getting to know your TI-Nspire", link: "" }
       ],
@@ -433,7 +491,20 @@ const SITE = {
               slides: "MVG Y11 Extended 26.27/Unit 2 Probability (Ch 25)/Y11 2.10–2.12 Probability.pptx" },
             { title: "Probability practice quiz (2.7–2.12)",
               practice: "MVG Y11 Extended 26.27/Unit 2 Probability (Ch 25)/MVG Y11 2.7-2.12 Practice Quiz.pdf",
-              answers: "MVG Y11 Extended 26.27/Unit 2 Probability (Ch 25)/MVG Y11 2.7-2.12 Practice Quiz KEY.pdf" }
+              answers: "MVG Y11 Extended 26.27/Unit 2 Probability (Ch 25)/MVG Y11 2.7-2.12 Practice Quiz KEY.pdf" },
+            { title: "Semester 1 Review",
+              review: "MVG Y11 Extended 26.27/Semester 1 Review/MVG Y11 Semester 1 Review.pdf",
+              answers: "MVG Y11 Extended 26.27/Semester 1 Review/Keys/MVG Y11 Semester 1 Review - Key.pdf",
+              slides: "MVG Y11 Extended 26.27/Semester 1 Review/MVG Y11 Semester 1 Review - Slides.pdf" },
+            { title: "Semester 1 Practice Paper 1 (no calculator)",
+              paper: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Practice Paper 1.pdf",
+              answers: "MVG Y11 Extended 26.27/Semester 1 Exams/Keys/MVG Y11 Semester 1 Practice Paper 1 - Key.pdf" },
+            { title: "Semester 1 Practice Paper 2 (calculator)",
+              paper: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Practice Paper 2.pdf",
+              answers: "MVG Y11 Extended 26.27/Semester 1 Exams/Keys/MVG Y11 Semester 1 Practice Paper 2 - Key.pdf" },
+            { title: "Practice investigation: Paper Folding",
+              investigation: "MVG Y11 Extended 26.27/Criterion B Investigation/MVG Y11 Practice Investigation - Paper Folding.pdf",
+              answers: "MVG Y11 Extended 26.27/Student Files/Semester 1/Practice Investigation - Paper Folding - Answers.pdf" }
           ],
           lessons: [
             ...[
@@ -506,8 +577,6 @@ const SITE = {
       name: "Year 13 IB Math AA HL",
       course: "IB DP Analysis & Approaches HL",
       upcoming: [
-        { week: "2026-11-16", what: "Review, then quiz on AHL 5.12–5.14 (Wednesday 18 Nov)" },
-        { week: "2026-11-30", what: "Review, then quiz on AHL 5.15–5.18 (Friday 4 Dec)" },
         { date: "2026-12-11", what: "IA final submission due on ManageBac" }
       ],
       tools: [
