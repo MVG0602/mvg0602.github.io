@@ -16,7 +16,7 @@
 */
 
 const SITE = {
-  updated: "27 Nov 2026",
+  updated: "1 Dec 2026",
   draft: false,
   filesBase: "../",
 
@@ -45,8 +45,6 @@ const SITE = {
       name: "Year 9 Math",
       course: "Pre-IB Year 3",
       upcoming: [
-        { week: "2026-11-23", what: "Unit 2 review (Thursday and Friday)" },
-        { week: "2026-11-30", what: "Unit 2 test (Monday 30 Nov)" },
         { week: "2026-11-30", what: "Unit 3 begins" },
         { week: "2026-12-14", what: "Unit 3 mid-unit quiz (3.1–3.4)" }
       ],
@@ -171,16 +169,11 @@ const SITE = {
         {
           id: "unit-3", code: "Unit 3", title: "Linear Functions and Models", status: "now", dates: "30 Nov – 1 Feb",
           materials: [
-            { title: "Part 1 packet (3.1–3.4)",
-              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes Part 1.pdf",
-              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Notes Part 1 - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assignments/Y9 Unit 3 Assignments Part 1.pdf",
-              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Assignments Part 1 - Answer key.pdf" },
-            { title: "Part 2 packet (3.5–3.8)",
-              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes Part 2.pdf",
-              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Notes Part 2 - Worked solutions.pdf",
-              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assignments/Y9 Unit 3 Assignments Part 2.pdf",
-              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Assignments Part 2 - Answer key.pdf" },
+            { title: "Notes and assignments (3.1–3.8)",
+              notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes (all).pdf",
+              solutions: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Notes - Worked solutions.pdf",
+              assignment: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assignments/Y9 Unit 3 Assignments (all).pdf",
+              answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Assignments - Answer key.pdf" },
             { title: "Quiz review (3.1–3.4)",
               review: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Assessments/Y9 Unit 3 Quiz Review.pdf",
               answers: "CCS Extra/MVG Y9 Math 26.27/Student Files/Unit 3 Linear Functions and Models/Unit 3 Quiz Review - Answer key.pdf" },
@@ -275,6 +268,8 @@ const SITE = {
       name: "Year 10 Standard",
       course: "Pre-IB Year 4",
       upcoming: [
+        { date: "2026-12-07", what: "Semester 1 exam: Paper 1 (no calculator)" },
+        { date: "2026-12-08", what: "Semester 1 exam: Paper 2 (calculator)" },
         { week: "2027-02-01", what: "Unit 3 test (Monday 1 Feb)" }
       ],
       tools: [
@@ -344,7 +339,8 @@ const SITE = {
             { title: "Semester 1 Review",
               review: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Semester 1 Review/Y10 Std Semester 1 Review.pdf",
               answers: "CCS Extra/MVG Y10 Standard 26.27/Student Files/Semester 1 Review/Semester 1 Review - Answer key.pdf",
-              slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Semester 1 Review/Y10 Std Semester 1 Review - Slides.pdf" }
+              slides: "MVG Pre-IB Mathematics/Y10 Math/Standard/Y10 Std Semester 1 Review/Y10 Std Semester 1 Review - Slides.pdf",
+              formula: "MVG Pre-IB Mathematics/Y10 Math/Formula Booklet/Y10 Formula Booklet.pdf" }
           ],
           lessons: [
             { code: "3.1", title: "Reading Key Features of Functions", ican: [
@@ -429,8 +425,8 @@ const SITE = {
       name: "Year 11 Extended",
       course: "Pre-IB Year 5",
       upcoming: [
-        { week: "2026-11-23", what: "Probability quiz (2.7–2.12)" },
-        { week: "2026-12-14", what: "Term 2 review, then Term 2 test (Units 1–2)" }
+        { date: "2026-12-07", what: "Semester 1 exam: Paper 1 (no calculator)" },
+        { date: "2026-12-08", what: "Semester 1 exam: Paper 2 (calculator)" }
       ],
       tools: [
         { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y11 Math/Formula Booklet/Y11 Formula Booklet.pdf" },
@@ -495,7 +491,8 @@ const SITE = {
             { title: "Semester 1 Review",
               review: "MVG Y11 Extended 26.27/Semester 1 Review/MVG Y11 Semester 1 Review.pdf",
               answers: "MVG Y11 Extended 26.27/Semester 1 Review/Keys/MVG Y11 Semester 1 Review - Key.pdf",
-              slides: "MVG Y11 Extended 26.27/Semester 1 Review/MVG Y11 Semester 1 Review - Slides.pdf" },
+              slides: "MVG Y11 Extended 26.27/Semester 1 Review/MVG Y11 Semester 1 Review - Slides.pdf",
+              formula: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Formula Sheet.pdf" },
             { title: "Semester 1 Practice Paper 1 (no calculator)",
               paper: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Practice Paper 1.pdf",
               answers: "MVG Y11 Extended 26.27/Semester 1 Exams/Keys/MVG Y11 Semester 1 Practice Paper 1 - Key.pdf" },

@@ -11,7 +11,8 @@
     ["answers", "Answers"],
     ["extension", "Extension"],
     ["markscheme", "Markscheme"],
-    ["slides", "Slides"]
+    ["slides", "Slides"],
+    ["formula", "Formula sheet"]
   ];
   const KEYS = ["solutions", "answers", "markscheme"];
   const STATUS = { done: "Done", now: "Now", next: "Coming up" };
