@@ -16,7 +16,7 @@
 */
 
 const SITE = {
-  updated: "1 Dec 2026",
+  updated: "11 Dec 2026",
   draft: false,
   filesBase: "../",
 
@@ -426,11 +426,14 @@ const SITE = {
       course: "Pre-IB Year 5",
       upcoming: [
         { date: "2026-12-07", what: "Semester 1 exam: Paper 1 (no calculator)" },
-        { date: "2026-12-08", what: "Semester 1 exam: Paper 2 (calculator)" }
+        { date: "2026-12-08", what: "Semester 1 exam: Paper 2 (calculator)" },
+        { week: "2027-01-18", what: "Unit 3 Quadratics and Patterns begins" },
+        { date: "2027-02-12", what: "Quiz on 3.1–3.8" }
       ],
       tools: [
         { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y11 Math/Formula Booklet/Y11 Formula Booklet.pdf" },
         { label: "Semester 1 exam formula sheet", link: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Formula Sheet.pdf" },
+        { label: "TI-Nspire quick reference", link: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/TI-Nspire Quick Reference.pdf" },
         { label: "TI-Nspire scavenger hunt", link: "MVG Y11 Extended 26.27/Resources/MVG TI NSpire Scavenger Hunt.pdf" },
         { label: "Getting to know your TI-Nspire", link: "" }
       ],
@@ -533,36 +536,62 @@ const SITE = {
           ]
         },
         {
-          id: "unit-3", code: "Unit 3", title: "Analysis and Using the Graphing Calculator", status: "next", dates: "Term 3",
+          id: "unit-3", code: "Unit 3", title: "Quadratics and Patterns", status: "next", dates: "18 Jan – 25 Mar",
+          materials: [
+            { title: "Part 1 packet: Quadratics (3.1–3.8)",
+              notes: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/1 Notes and Assignments/1 Whole unit 3.1-3.8/MVG Y11 3.1-3.8 Notes.pdf",
+              assignment: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/1 Notes and Assignments/1 Whole unit 3.1-3.8/MVG Y11 3.1-3.8 Assignments.pdf",
+              slides: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/2 Slides/Y11 3.1-3.8 Quadratics - Slides.pdf" },
+            ...["3.1-3.3", "3.4-3.6", "3.7-3.8"].map(r => ({
+              title: `Lessons ${r.replace("-", "–")}: answers`,
+              solutions: `MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Lessons ${r} Notes - Worked solutions.pdf`,
+              answers: `MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Lessons ${r} Assignments - Answer key.pdf` })),
+            { title: "Practice quiz (3.1–3.8)",
+              practice: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/3.1-3.8 Practice Quiz.pdf",
+              answers: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/3.1-3.8 Practice Quiz - Answer key.pdf" }
+          ],
           lessons: [
-            { code: "3.1", title: "Correlation (22A)" },
-            { code: "3.2", title: "Line of Best Fit by Eye (22B)" },
-            { code: "3.3", title: "Linear Regression (22C)" },
-            { code: "3.4", title: "Directed Line Segments; Vector Equality (24A–B)" },
-            { code: "3.5", title: "Vector Addition and Subtraction (24C–D)" },
-            { code: "3.6", title: "Vectors in Component Form (24E)" },
-            { code: "3.7", title: "Scalar Multiplication; Parallel Vectors (24F–G)" },
-            { code: "3.8", title: "Vectors in Geometry (24H)" },
-            { code: "3.9", title: "GDC: Graphing Functions and Viewing Windows" },
-            { code: "3.10", title: "GDC: Zeros, Intersections and Turning Points" },
-            { code: "3.11", title: "GDC: Solving Equations Graphically" },
-            { code: "3.12", title: "GDC: Data Lists, Scatter Plots and Regression Models" }
+            ...[
+              ["3.1", "Graphing and solving on the TI-Nspire", "3.1-3.3"],
+              ["3.2", "Solving quadratic equations", "3.1-3.3"],
+              ["3.3", "Graphs of quadratic functions", "3.1-3.3"],
+              ["3.4", "Axis of symmetry and vertex form", "3.4-3.6"],
+              ["3.5", "Finding a quadratic function", "3.4-3.6"],
+              ["3.6", "The discriminant", "3.4-3.6"],
+              ["3.7", "Quadratic inequalities", "3.7-3.8"],
+              ["3.8", "Problem solving with quadratics", "3.7-3.8"]
+            ].map(([code, title, part]) => {
+              const s = "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/";
+              return { code, title,
+                notes: `${s}${code} Notes.pdf`,
+                solutions: `${s}${code} Notes - Worked solutions.pdf`,
+                assignment: `${s}${code} Assignment.pdf`,
+                answers: `${s}Lessons ${part} Assignments - Answer key.pdf` };
+            }),
+            { code: "3.9", title: "Number sequences" },
+            { code: "3.10", title: "Arithmetic sequences" },
+            { code: "3.11", title: "Arithmetic series" },
+            { code: "3.12", title: "Geometric sequences" },
+            { code: "3.13", title: "Geometric series" },
+            { code: "3.14", title: "The difference method" },
+            { code: "3.15", title: "Pascal's triangle and combinations" },
+            { code: "3.16", title: "Binomial expansion" },
+            { code: "3.17", title: "Finding a specific term" }
           ]
         },
         {
-          id: "unit-4", code: "Unit 4", title: "Further Preparation", status: "next", dates: "Term 4",
+          id: "unit-4", code: "Unit 4", title: "Data, Modelling and Vectors", status: "next", dates: "5 Apr – 9 Jun",
           lessons: [
-            { code: "4.1", title: "Quadratic Equations; the Null Factor Law (21A–B)" },
-            { code: "4.2", title: "The Quadratic Formula (21C)" },
-            { code: "4.3", title: "Quadratic Functions and Their Graphs (21D–E)" },
-            { code: "4.4", title: "Axes Intercepts; Line of Symmetry and Vertex (21F–G)" },
-            { code: "4.5", title: "Finding a Quadratic Function (21H)" },
-            { code: "4.6", title: "Using Technology; Problem Solving (21I–J)" },
-            { code: "4.7", title: "The Discriminant and the Nature of Roots" },
-            { code: "4.8", title: "Quadratic Inequalities" },
-            { code: "4.9", title: "Binomial Expansion and Pascal's Triangle" },
-            { code: "4.10", title: "The Binomial Theorem and nCr" },
-            { code: "4.11", title: "Finding a Specific Term or Coefficient" }
+            { code: "4.1", title: "Scatter plots and correlation" },
+            { code: "4.2", title: "Line of best fit" },
+            { code: "4.3", title: "Linear regression on the TI-Nspire" },
+            { code: "4.4", title: "Non-linear regression on the TI-Nspire" },
+            { code: "4.5", title: "Choosing a model" },
+            { code: "4.6", title: "Introduction to vectors" },
+            { code: "4.7", title: "Adding and subtracting vectors" },
+            { code: "4.8", title: "Vectors in component form" },
+            { code: "4.9", title: "Scalar multiplication and parallel vectors" },
+            { code: "4.10", title: "Vectors in geometry" }
           ]
         }
       ]

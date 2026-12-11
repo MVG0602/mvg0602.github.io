@@ -167,7 +167,7 @@
     let lessonHtml;
     if (!lessons.length) lessonHtml = `<p class="hint">The lesson list for this unit is coming soon.</p>`;
     else {
-      const hint = u.status === "next" ? `<p class="hint">Files appear here when we start this unit.</p>`
+      const hint = (u.status === "next" && !anyLessonFiles && !mats.length) ? `<p class="hint">Files appear here when we start this unit.</p>`
         : (!anyLessonFiles && mats.length) ? `<p class="hint">This unit's notes and assignments are in the whole-unit files above.</p>` : "";
       const anyIcan = lessons.some(l => (l.ican || []).length);
       lessonHtml = hint + (anyIcan ? `<p class="hint">Click a lesson to see its I can goals.</p>` : "") +
