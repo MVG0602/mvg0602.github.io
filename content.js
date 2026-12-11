@@ -274,7 +274,6 @@ const SITE = {
       ],
       tools: [
         { label: "Formula booklet", link: "MVG Pre-IB Mathematics/Y10 Math/Formula Booklet/Y10 Formula Booklet.pdf" },
-        { label: "Getting to know your TI-Nspire", link: "" }
       ],
       units: [
         {
@@ -435,7 +434,6 @@ const SITE = {
         { label: "Semester 1 exam formula sheet", link: "MVG Y11 Extended 26.27/Semester 1 Exams/MVG Y11 Semester 1 Formula Sheet.pdf" },
         { label: "TI-Nspire quick reference", link: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/TI-Nspire Quick Reference.pdf" },
         { label: "TI-Nspire scavenger hunt", link: "MVG Y11 Extended 26.27/Resources/MVG TI NSpire Scavenger Hunt.pdf" },
-        { label: "Getting to know your TI-Nspire", link: "" }
       ],
       units: [
         {
@@ -540,33 +538,31 @@ const SITE = {
           materials: [
             { title: "Part 1 packet: Quadratics (3.1–3.8)",
               notes: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/1 Notes and Assignments/1 Whole unit 3.1-3.8/MVG Y11 3.1-3.8 Notes.pdf",
+              solutions: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Part 1 Notes - Worked solutions.pdf",
               assignment: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/1 Notes and Assignments/1 Whole unit 3.1-3.8/MVG Y11 3.1-3.8 Assignments.pdf",
+              answers: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Part 1 Assignments - Answer key.pdf",
               slides: "MVG Y11 Extended 26.27/Unit 3 Quadratics (Ch 21)/2 Slides/Y11 3.1-3.8 Quadratics - Slides.pdf" },
-            ...["3.1-3.3", "3.4-3.6", "3.7-3.8"].map(r => ({
-              title: `Lessons ${r.replace("-", "–")}: answers`,
-              solutions: `MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Lessons ${r} Notes - Worked solutions.pdf`,
-              answers: `MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/Lessons ${r} Assignments - Answer key.pdf` })),
             { title: "Practice quiz (3.1–3.8)",
               practice: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/3.1-3.8 Practice Quiz.pdf",
               answers: "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/3.1-3.8 Practice Quiz - Answer key.pdf" }
           ],
           lessons: [
             ...[
-              ["3.1", "Graphing and solving on the TI-Nspire", "3.1-3.3"],
-              ["3.2", "Solving quadratic equations", "3.1-3.3"],
-              ["3.3", "Graphs of quadratic functions", "3.1-3.3"],
-              ["3.4", "Axis of symmetry and vertex form", "3.4-3.6"],
-              ["3.5", "Finding a quadratic function", "3.4-3.6"],
-              ["3.6", "The discriminant", "3.4-3.6"],
-              ["3.7", "Quadratic inequalities", "3.7-3.8"],
-              ["3.8", "Problem solving with quadratics", "3.7-3.8"]
-            ].map(([code, title, part]) => {
+              ["3.1", "Graphing and solving on the TI-Nspire"],
+              ["3.2", "Solving quadratic equations"],
+              ["3.3", "Graphs of quadratic functions"],
+              ["3.4", "Axis of symmetry and vertex form"],
+              ["3.5", "Finding a quadratic function"],
+              ["3.6", "The discriminant"],
+              ["3.7", "Quadratic inequalities"],
+              ["3.8", "Problem solving with quadratics"]
+            ].map(([code, title]) => {
               const s = "MVG Y11 Extended 26.27/Student Files/Unit 3 Quadratics and Patterns/";
               return { code, title,
                 notes: `${s}${code} Notes.pdf`,
                 solutions: `${s}${code} Notes - Worked solutions.pdf`,
                 assignment: `${s}${code} Assignment.pdf`,
-                answers: `${s}Lessons ${part} Assignments - Answer key.pdf` };
+                answers: `${s}${code} Assignment - Answer key.pdf` };
             }),
             { code: "3.9", title: "Number sequences" },
             { code: "3.10", title: "Arithmetic sequences" },
@@ -607,7 +603,6 @@ const SITE = {
       ],
       tools: [
         { label: "IB formula booklet", link: "" },
-        { label: "Getting to know your TI-Nspire", link: "" }
       ],
       units: [
         {
