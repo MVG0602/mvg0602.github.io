@@ -16,7 +16,7 @@
 */
 
 const SITE = {
-  updated: "11 Dec 2026",
+  updated: "15 Dec 2026",
   draft: false,
   filesBase: "../",
 
@@ -45,8 +45,7 @@ const SITE = {
       name: "Year 9 Math",
       course: "Pre-IB Year 3",
       upcoming: [
-        { week: "2026-11-30", what: "Unit 3 begins" },
-        { week: "2026-12-14", what: "Unit 3 mid-unit quiz (3.1–3.4)" }
+        { week: "2027-01-18", what: "Unit 3 Linear Functions and Models begins (after the holiday)" }
       ],
       units: [
         {
@@ -167,7 +166,7 @@ const SITE = {
           })
         },
         {
-          id: "unit-3", code: "Unit 3", title: "Linear Functions and Models", status: "now", dates: "30 Nov – 1 Feb",
+          id: "unit-3", code: "Unit 3", title: "Linear Functions and Models", status: "next", dates: "From 18 Jan",
           materials: [
             { title: "Notes and assignments (3.1–3.8)",
               notes: "MVG Pre-IB Mathematics/Y9 Math/Y9 Unit 3 - Linear Functions and Models/Y9 Unit 3 Notes/Y9 Unit 3 Notes (all).pdf",
